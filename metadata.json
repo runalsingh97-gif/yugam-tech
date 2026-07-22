@@ -1,0 +1,6 @@
+{
+  "name": "YUGAM TECH",
+  "description": "High-Tech E-Commerce Store for YUGAM TECH - Future Delivered",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
